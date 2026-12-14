@@ -8,7 +8,7 @@ import { join } from "node:path";
 // Spot was about $47,900 on 13 Dec 2026 after the
 // 10 Dec flush to $46,693: a capitulation low, then
 // thin holiday liquidity for the squeeze back up
-// toward the shelf price broke down from.
+// toward the shelf price first broke down from.
 const LINE =
   "$51,200 next Friday — the Dec 10 flush to $46,693 " +
   "exhausted sellers, and short covering into thin " +
